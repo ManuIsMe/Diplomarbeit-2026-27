@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.0.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -648,7 +648,11 @@
         "uuid": "fcf223a2-ccc4-4e32-9583-450c8a89f963"
       }
     ],
+<<<<<<< HEAD
+    "used_designators": "U1",
+=======
     "used_designators": "J16,R3-4,#PWR13,#PWR15",
+>>>>>>> 5aa5896073c911569840eaac4012f3bc7019784e
     "variants": []
   },
   "sheets": [
@@ -667,6 +671,10 @@
     [
       "3bdeb591-1978-4b23-ad89-70cba33bedbb",
       "Unfallerkennung"
+    ],
+    [
+      "c1bea71a-5aeb-4b15-ab08-b6eeae6ccc29",
+      "Canbus"
     ]
   ],
   "text_variables": {},
