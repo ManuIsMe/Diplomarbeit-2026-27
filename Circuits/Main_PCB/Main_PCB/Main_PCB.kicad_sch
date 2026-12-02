@@ -4,10 +4,15 @@
 	(generator_version "10.0")
 	(uuid "fcf223a2-ccc4-4e32-9583-450c8a89f963")
 	(paper "A4")
+	(title_block
+		(title "Modernizing Cars with New Technologies")
+		(date "2026-11-05")
+		(rev "1.0.0")
+	)
 	(lib_symbols)
 	(sheet
 		(at 151.13 19.05)
-		(size 127 81.28)
+		(size 106.68 67.31)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -21,7 +26,7 @@
 		)
 		(uuid "188103a7-7aa9-41e8-ba98-afd4a2d9b4da")
 		(property "Sheetname" "Totwinkel"
-			(at 197.612 108.204 0)
+			(at 181.61 93.472 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32,7 +37,7 @@
 			)
 		)
 		(property "Sheetfile" "Totwinkel.kicad_sch"
-			(at 151.13 100.9146 0)
+			(at 151.13 88.138 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -51,8 +56,8 @@
 		)
 	)
 	(sheet
-		(at 19.05 111.76)
-		(size 127 73.66)
+		(at 19.05 95.25)
+		(size 106.68 58.42)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -66,7 +71,7 @@
 		)
 		(uuid "3bdeb591-1978-4b23-ad89-70cba33bedbb")
 		(property "Sheetname" "Unfallerkennung"
-			(at 51.054 193.294 0)
+			(at 52.578 160.782 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -77,7 +82,7 @@
 			)
 		)
 		(property "Sheetfile" "Unfallerkennung.kicad_sch"
-			(at 19.05 186.0046 0)
+			(at 19.05 154.686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -96,8 +101,53 @@
 		)
 	)
 	(sheet
+		(at 151.13 95.25)
+		(size 106.68 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c1bea71a-5aeb-4b15-ab08-b6eeae6ccc29")
+		(property "Sheetname" "Canbus"
+			(at 184.658 160.782 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 5.08 5.08)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Canbus.kicad_sch"
+			(at 151.13 154.686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/fcf223a2-ccc4-4e32-9583-450c8a89f963"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 19.05 19.05)
-		(size 127 81.28)
+		(size 106.68 67.31)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -111,7 +161,7 @@
 		)
 		(uuid "c1dc8b47-a7ab-48c0-ae4d-81e2d4f8e62a")
 		(property "Sheetname" "Parktronik"
-			(at 61.722 108.458 0)
+			(at 50.8 93.726 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -122,7 +172,7 @@
 			)
 		)
 		(property "Sheetfile" "untitled.kicad_sch"
-			(at 19.05 100.9146 0)
+			(at 19.05 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
