@@ -648,7 +648,11 @@
         "uuid": "fcf223a2-ccc4-4e32-9583-450c8a89f963"
       }
     ],
+<<<<<<< HEAD
     "used_designators": "U1",
+=======
+    "used_designators": "J16,R3-4,#PWR13,#PWR15",
+>>>>>>> 5aa5896073c911569840eaac4012f3bc7019784e
     "variants": []
   },
   "sheets": [
