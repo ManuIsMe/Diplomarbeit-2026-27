@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LMR51460FSQDRRRQ1") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/LMR51460FSQDRRRQ1") (options "") (descr ""))
+)
