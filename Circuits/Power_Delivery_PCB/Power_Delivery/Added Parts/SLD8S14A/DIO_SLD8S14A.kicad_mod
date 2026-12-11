@@ -1,0 +1,182 @@
+
+(footprint DIO_SLD8S14A (layer F.Cu) (tedit 6B1AF950)
+  (descr "")
+  (attr smd)
+  (fp_text reference REF** (at -4.71 -6.965 0) (layer F.SilkS)
+    (effects (font (size 1.0 1.0) (thickness 0.15)))
+  )
+  (fp_text value DIO_SLD8S14A (at -0.265 6.965 0) (layer F.Fab)
+    (effects (font (size 1.0 1.0) (thickness 0.15)))
+  )
+  (pad K smd rect (at -6.485 0.0) (size 2.3 3.0) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad A smd custom (at 2.54 0.0) (size 6.0 6.0) (layers F.Cu) (options (clearance outline) (anchor rect))
+    (primitives
+      (gr_poly
+        (pts
+          (xy -4.075 -4.445)
+          (xy -4.075 4.445)
+          (xy 2.935 4.445)
+          (xy 2.935 5.25)
+          (xy 5.095 5.25)
+          (xy 5.095 -5.25)
+          (xy 2.935 -5.25)
+          (xy 2.935 -4.445)
+        ) (width 0)
+      )
+    )
+  )
+  (fp_line (start 7.42 -5.08) (end 7.42 5.08) (layer F.Fab) (width 0.127))
+  (fp_line (start 7.42 5.08) (end -1.85 5.08) (layer F.Fab) (width 0.127))
+  (fp_line (start -1.85 5.08) (end -1.85 -5.08) (layer F.Fab) (width 0.127))
+  (fp_line (start -1.85 -5.08) (end 7.42 -5.08) (layer F.Fab) (width 0.127))
+  (fp_line (start 5.155 5.08) (end -1.85 5.08) (layer F.SilkS) (width 0.127))
+  (fp_line (start -1.85 -5.08) (end 5.155 -5.08) (layer F.SilkS) (width 0.127))
+  (fp_line (start -7.885 -5.6) (end -7.885 5.6) (layer F.CrtYd) (width 0.05))
+  (fp_line (start -7.885 5.6) (end 7.985 5.6) (layer F.CrtYd) (width 0.05))
+  (fp_line (start 7.985 5.6) (end 7.985 -5.6) (layer F.CrtYd) (width 0.05))
+  (fp_line (start 7.985 -5.6) (end -7.885 -5.6) (layer F.CrtYd) (width 0.05))
+  (fp_circle (center -8.635 0.0) (end -8.535 0.0) (layer F.SilkS) (width 0.2))
+  (fp_circle (center -8.635 0.0) (end -8.535 0.0) (layer F.Fab) (width 0.2))
+  (fp_poly
+    (pts
+      (xy -1.635 -4.545)
+      (xy -1.635 4.545)
+      (xy 5.375 4.545)
+      (xy 5.375 5.35)
+      (xy 7.735 5.35)
+      (xy 7.735 -5.35)
+      (xy 5.375 -5.35)
+      (xy 5.375 -4.545)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_line (start -1.85 -4.765) (end -1.85 -5.08) (layer F.SilkS) (width 0.127))
+  (fp_line (start -1.85 5.08) (end -1.85 4.765) (layer F.SilkS) (width 0.127))
+  (fp_poly
+    (pts
+      (xy -1.11 -4.035)
+      (xy 0.33 -4.035)
+      (xy 0.33 -2.635)
+      (xy -1.11 -2.635)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.18 -4.035)
+      (xy 2.62 -4.035)
+      (xy 2.62 -2.635)
+      (xy 1.18 -2.635)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 3.47 -4.035)
+      (xy 4.91 -4.035)
+      (xy 4.91 -2.635)
+      (xy 3.47 -2.635)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 5.76 -4.84)
+      (xy 7.2 -4.84)
+      (xy 7.2 -2.635)
+      (xy 5.76 -2.635)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -1.11 -1.815)
+      (xy 0.33 -1.815)
+      (xy 0.33 -0.415)
+      (xy -1.11 -0.415)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.18 -1.815)
+      (xy 2.62 -1.815)
+      (xy 2.62 -0.415)
+      (xy 1.18 -0.415)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 3.47 -1.815)
+      (xy 4.91 -1.815)
+      (xy 4.91 -0.415)
+      (xy 3.47 -0.415)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 5.76 -1.815)
+      (xy 7.2 -1.815)
+      (xy 7.2 -0.415)
+      (xy 5.76 -0.415)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -1.11 0.405)
+      (xy 0.33 0.405)
+      (xy 0.33 1.805)
+      (xy -1.11 1.805)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.18 0.405)
+      (xy 2.62 0.405)
+      (xy 2.62 1.805)
+      (xy 1.18 1.805)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 3.47 0.405)
+      (xy 4.91 0.405)
+      (xy 4.91 1.805)
+      (xy 3.47 1.805)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 5.76 0.405)
+      (xy 7.2 0.405)
+      (xy 7.2 1.805)
+      (xy 5.76 1.805)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -1.11 2.625)
+      (xy 0.33 2.625)
+      (xy 0.33 4.025)
+      (xy -1.11 4.025)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.18 2.625)
+      (xy 2.62 2.625)
+      (xy 2.62 4.025)
+      (xy 1.18 4.025)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 3.47 2.625)
+      (xy 4.91 2.625)
+      (xy 4.91 4.025)
+      (xy 3.47 4.025)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 5.76 2.625)
+      (xy 7.2 2.625)
+      (xy 7.2 4.84)
+      (xy 5.76 4.84)
+    ) (layer F.Paste) (width 0)
+  )
+)
