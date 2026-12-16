@@ -149,6 +149,52 @@
 		)
 	)
 	(sheet
+		(at 17.78 153.67)
+		(size 100.33 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a1591575-3764-46c5-bda3-f7d6fd720983")
+		(property "Sheetname" "Arduino"
+			(at 17.78 152.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Arduino.kicad_sch"
+			(at 17.78 191.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/fcf223a2-ccc4-4e32-9583-450c8a89f963"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 124.46 64.77)
 		(size 96.52 39.37)
 		(exclude_from_sim no)

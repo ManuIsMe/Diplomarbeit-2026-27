@@ -4,4 +4,6 @@
 	(lib (name "JSN-SR04T") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/JSN-SR04T") (options "") (descr ""))
 	(lib (name "MPU6050") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/OC09600") (options "") (descr ""))
 	(lib (name "ESP32-C6") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/113991254") (options "") (descr ""))
+	(lib (name "SIM800L") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/SIM800L/SIM800L-Core-Module-KiCad-Footprint-main") (options "") (descr ""))
+	(lib (name "ZC323200") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/ZC323200") (options "") (descr ""))
 )

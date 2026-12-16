@@ -1,0 +1,74 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "37bc84c9-4f4d-4b37-b992-b60dac990c65")
+	(paper "A4")
+	(lib_symbols)
+	(rectangle
+		(start 137.16 67.31)
+		(end 166.37 116.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4e589b10-1056-406e-901d-fcc569183bd4")
+	)
+	(rectangle
+		(start 40.64 67.31)
+		(end 82.55 116.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "75259bc2-6ba6-4b70-95b4-11bcc2713b59")
+	)
+	(rectangle
+		(start 88.9 67.31)
+		(end 130.81 116.84)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9c87f481-2068-46c0-b740-a3b6f8a1dd38")
+	)
+	(text "Arduino Pins"
+		(exclude_from_sim no)
+		(at 60.706 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2867b9fe-ade8-4cb8-ae5c-2767b622fb59")
+	)
+	(text "CAN Controller"
+		(exclude_from_sim no)
+		(at 108.966 115.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "341fab99-a272-4117-b76c-314e19e1dec5")
+	)
+	(text "CAN-Module"
+		(exclude_from_sim no)
+		(at 152.146 115.316 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "50fe0d52-e34d-4f9a-a421-476fd492e80e")
+	)
+)

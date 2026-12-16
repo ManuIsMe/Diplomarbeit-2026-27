@@ -4,4 +4,6 @@
 	(lib (name "JSN-SR04T") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/JSN-SR04T/JSN-SR04T.kicad_sym") (options "") (descr ""))
 	(lib (name "MPX5010DP") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/MPX5010DP/MPX5010DP.kicad_sym") (options "") (descr ""))
 	(lib (name "113991254") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/113991254/113991254.kicad_sym") (options "") (descr ""))
+	(lib (name "SIM800L") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/SIM800L/SIM800L-Core-Module-KiCad-Footprint-main/sim800l-core.kicad_sym") (options "") (descr ""))
+	(lib (name "ZC323200") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/ZC323200/ZC323200.kicad_sym") (options "") (descr ""))
 )
