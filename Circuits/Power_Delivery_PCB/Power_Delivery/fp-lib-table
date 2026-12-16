@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LMR51460FSQDRRRQ1") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/LMR51460FSQDRRRQ1") (options "") (descr ""))
+	(lib (name "3557-2") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/3557-2") (options "") (descr ""))
+	(lib (name "WE-HCF_2013") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/WE-HCF_2013") (options "") (descr ""))
+	(lib (name "SLD8S14A") (type "KiCad") (uri "${KIPRJMOD}/Added Parts/SLD8S14A") (options "") (descr ""))
+)

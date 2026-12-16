@@ -1,0 +1,69 @@
+Mouser Bauteile:
+
+-----Alle Mouser Bauteile min. 5 mal--------------
+DCDC-Buck:
+- LMR51460FSQDRRRQ1; https://www.mouser.at/de/ProductDetail/Texas-Instruments/LMR51460FSQDRRRQ1?qs=iLKYxzqNS77OMtcB5IABpg%3D%3D
+
+Input Protection:
+- PMOS: TJ30S06M3L; https://www.mouser.at/de/ProductDetail/Toshiba/TJ30S06M3LT6L1NQ?qs=QrGA9tEX17On%2FaDbJIqdAQ%3D%3D
+- TVS-Diode: SM8S18A; https://www.mouser.at/de/ProductDetail/Littelfuse/SM8S18A?qs=IKkN%2F947nfA4oovmt13c8A%3D%3D
+- Zener-Diode: BZX384B12-HE3_A08; https://www.mouser.at/de/ProductDetail/Vishay/BZX384B12-HE3_A08?qs=CoAU%2FpHVZXzcX%252BmUkNhH%2Fg%3D%3D
+- Sicherungshalterung: 01000066Z; https://www.mouser.at/de/ProductDetail/Littelfuse/01000066Z?qs=pUKx8fyJudCsEP4JI%2FkuSA%3D%3D
+
+5V-Wandler:
+- 19.1k Resistor (1206); https://www.mouser.at/de/ProductDetail/YAGEO/RT1206BRD0719K1L?qs=zfFchzNfpNFCEW0Ul37l5w%3D%3D
+- 4.7µH Spule (101040); https://www.mouser.at/de/ProductDetail/Pulse-Electronics/AMRM001010404R7MA1?qs=HoCaDK9Nz5fZa4yIvA5wOQ%3D%3D
+
+3.3V-Wandler:
+- 68uF, 16V (6032); https://www.mouser.at/de/ProductDetail/KYOCERA-AVX/TAJC686K016RNJ?qs=fdqkYiOtZpfK3CLi3NpXvA%3D%3D
+- 31.6k Resistor (1206); https://www.mouser.at/de/ProductDetail/YAGEO/RT1206FRE0731K6L?qs=sGAEpiMZZMtlubZbdhIBIAik%252Bt0yKDKe%2FoUbTKxI7Wg%3D
+- 3.3µH Spule (101040); https://www.mouser.at/de/ProductDetail/Pulse-Electronics/AMRM001010403R3MA1?qs=HoCaDK9Nz5ecqOlqCVcRtw%3D%3D
+
+4V-Wandler:
+- 68uF, 16V (6032); https://www.mouser.at/de/ProductDetail/KYOCERA-AVX/TAJC686K016RNJ?qs=fdqkYiOtZpfK3CLi3NpXvA%3D%3D
+- 24.9k Resistor (1206); https://www.mouser.at/de/ProductDetail/Bourns/CR0603-FX-2492ELF?qs=sGAEpiMZZMukHu%252BjC5l7YVd4%2FuY0Np0vyuY2Fu7FcaQ%3D
+- 8.2µH (8040): https://www.mouser.at/de/ProductDetail/Wurth-Elektronik/74437358082?qs=HXx4m3XcTe37N%252BczOp46tA%3D%3D
+
+8V-Wandler:
+- 33µF, 20V (7343); https://www.mouser.at/de/ProductDetail/KYOCERA-AVX/TPSD336M020R0200?qs=sGAEpiMZZMsh%252B1woXyUXj2QJIjn%252B8J4QhvfRfGg%252Bx2Q%3D
+- 33µH (Footprint runtergeladen): https://www.mouser.at/de/ProductDetail/Wurth-Elektronik/7443633300?qs=AXuZnX5ayYS5ujy3mkHtnQ%3D%3D
+
+---------------JLC Parts---------------
+
+JLC Parts (Number):
+Input Protection:
+- 100nF, 50V, X7R (0603): C14663
+- 1µF, 50V, X7R (1206): C1926
+- 100µF(10 mal 10µF), 50V, X5R (1206): C13585 
+- 100k (1206): C17900
+
+3.3V-Wandler:
+- 100nF, 50V, X7R (0603): C14663
+- 100k (1206): C17900
+- 4,7µF, 50V (1206): C29823
+- 1k (1206): C4410
+- 33pF, 50V (0603): C1663
+
+4V-Wandler:
+- 100nF, 50V, X7R (0603): C14663
+- 100k (1206): C17900
+- 4,7µF, 50V (1206): C29823
+- 1k (1206): C4410
+- 33pF, 50V (0603): C1663
+
+
+5V-Wandler:
+- 100nF, 50V, X7R (0603): C14663
+- 100k (1206): C17900
+- 4,7µF, 50V (1206): C29823
+- 1k (1206): C4410 
+- 33pF, 50V (0603): C1663
+- 47µF, 10V (1206): C96123
+
+8V-Wandler:
+- 100nF, 50V, X7R (0603): C14663
+- 100k (1206): C17900
+- 4,7µF, 50V (1206): C29823
+- 1k (1206): C4410
+- 33pF, 50V (0603): C1663
+- 11k (0805): C17429

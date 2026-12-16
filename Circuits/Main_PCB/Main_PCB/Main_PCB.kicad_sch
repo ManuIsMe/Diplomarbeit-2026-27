@@ -11,12 +11,13 @@
 	)
 	(lib_symbols)
 	(sheet
-		(at 151.13 19.05)
-		(size 106.68 67.31)
+		(at 17.78 64.77)
+		(size 101.6 39.37)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -24,65 +25,20 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "188103a7-7aa9-41e8-ba98-afd4a2d9b4da")
-		(property "Sheetname" "Totwinkel"
-			(at 181.61 93.472 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 5.08 5.08)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Totwinkel.kicad_sch"
-			(at 151.13 88.138 0)
+		(uuid "2541d666-d2df-4c19-8e70-e3130dfb6be3")
+		(property "Sheetname" "Car_Right"
+			(at 17.78 64.0584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "Main_PCB"
-				(path "/fcf223a2-ccc4-4e32-9583-450c8a89f963"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 19.05 95.25)
-		(size 106.68 58.42)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "3bdeb591-1978-4b23-ad89-70cba33bedbb")
-		(property "Sheetname" "Unfallerkennung"
-			(at 52.578 160.782 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 5.08 5.08)
-				)
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Unfallerkennung.kicad_sch"
-			(at 19.05 154.686 0)
+		(property "Sheetfile" "Car_Right.kicad_sch"
+			(at 17.78 104.7246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -101,12 +57,13 @@
 		)
 	)
 	(sheet
-		(at 151.13 95.25)
-		(size 106.68 58.42)
+		(at 17.78 16.51)
+		(size 101.6 43.18)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -114,20 +71,158 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "c1bea71a-5aeb-4b15-ab08-b6eeae6ccc29")
-		(property "Sheetname" "Canbus"
-			(at 184.658 160.782 0)
+		(uuid "2bd824eb-ed81-4eed-acfa-479b878896ff")
+		(property "Sheetname" "Car_Front"
+			(at 17.78 15.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 5.08 5.08)
+					(size 1.27 1.27)
 				)
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "Canbus.kicad_sch"
-			(at 151.13 154.686 0)
+		(property "Sheetfile" "Car_Front.kicad_sch"
+			(at 17.78 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/fcf223a2-ccc4-4e32-9583-450c8a89f963"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 124.46 16.51)
+		(size 96.52 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9e2db1fe-5dc8-4a00-9b8b-9179ced1c8e0")
+		(property "Sheetname" "Car_Left"
+			(at 124.46 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Car_Left.kicad_sch"
+			(at 124.46 60.2746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/fcf223a2-ccc4-4e32-9583-450c8a89f963"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 153.67)
+		(size 100.33 36.83)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a1591575-3764-46c5-bda3-f7d6fd720983")
+		(property "Sheetname" "Arduino"
+			(at 17.78 152.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Arduino.kicad_sch"
+			(at 17.78 191.0846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/fcf223a2-ccc4-4e32-9583-450c8a89f963"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 124.46 64.77)
+		(size 96.52 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b9fe1a34-a595-4279-9c7b-8e140ba5277b")
+		(property "Sheetname" "Car_Rear"
+			(at 124.46 64.0584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Car_Rear.kicad_sch"
+			(at 124.46 104.7246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -146,12 +241,13 @@
 		)
 	)
 	(sheet
-		(at 19.05 19.05)
-		(size 106.68 67.31)
+		(at 17.78 111.76)
+		(size 100.33 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -159,20 +255,20 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "c1dc8b47-a7ab-48c0-ae4d-81e2d4f8e62a")
-		(property "Sheetname" "Parktronik"
-			(at 50.8 93.726 0)
+		(uuid "c927cf0a-0aa9-4a7d-97c7-ba78dae3ab74")
+		(property "Sheetname" "Car_Rear2"
+			(at 17.78 111.0484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 5.08 5.08)
+					(size 1.27 1.27)
 				)
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
-			(at 19.05 87.63 0)
+		(property "Sheetfile" "Car_Rear2.kicad_sch"
+			(at 17.78 147.9046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -185,7 +281,53 @@
 		(instances
 			(project "Main_PCB"
 				(path "/fcf223a2-ccc4-4e32-9583-450c8a89f963"
-					(page "2")
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 124.46 113.03)
+		(size 96.52 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dabf4c1f-da4c-41d3-be79-f30a5fc40648")
+		(property "Sheetname" "GPS"
+			(at 124.46 112.3184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GPS.kicad_sch"
+			(at 124.46 147.9046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Main_PCB"
+				(path "/fcf223a2-ccc4-4e32-9583-450c8a89f963"
+					(page "7")
 				)
 			)
 		)

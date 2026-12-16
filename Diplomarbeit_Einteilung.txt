@@ -1,7 +1,4 @@
 Nicolas:
-	- 3D-Modell review
-	- PCB design
-	- Schaltplan design
 	- Automatische Unfallerkennung
 		- Sensor Montage (6 Sensoren)
 		- Programmierung
@@ -16,10 +13,12 @@ Nicolas:
 			- Blinker Auslesen (hintere Blinker Leuchten)
 			- Warnlichter programmieren (A-Säulen)
 			- Akustisches Warnsignal programmieren (Lautsprecher links/rechts)
+	- CAN-Bus-System
+		- Bearbeitung / Programmierung der ESP32-C6 und CAN-Module
 Manuel:
 	- 3D-Modellieren (Display Halterung / Sensorhalterung in der Autokarosserie)
-	- PCB review
-	- Schaltplan review
+	- PCB design
+	- Schaltplan design
 	- Parksensoren
 		- Sensor Montage (6 Sensoren)
 		- Programmierung
@@ -32,5 +31,3 @@ Gemeinsame Arbeit:
 	- Sensoren Montage
 	- Totwinkel Ausmessung
 	- Parksensoren nähe ausmessen
-	- PCB gesamt
-	- Schaltplan gesamt
