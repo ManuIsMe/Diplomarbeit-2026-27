@@ -5,7 +5,7 @@
 	(uuid "4b705f50-b505-4f49-be94-83f1258d0a0a")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x02_Socket"
+		(symbol "Connector:Conn_01x01_Socket"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -25,8 +25,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02_Socket"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x01_Socket"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
+			(property "Description" "Generic connector, single row, 01x01, script generated"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -100,22 +100,10 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_Socket_1_1"
+			(symbol "Conn_01x01_Socket_1_1"
 				(polyline
 					(pts
 						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
 					)
 					(stroke
 						(width 0.1524)
@@ -137,18 +125,6 @@
 						(type none)
 					)
 				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(pin passive line
 					(at -5.08 0 0)
 					(length 3.81)
@@ -160,24 +136,6 @@
 						)
 					)
 					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1546,16 +1504,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 62.23) (xy 191.77 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15782ad4-3c68-430c-a916-07d51e807fe0")
-	)
-	(wire
-		(pts
 			(xy 121.92 77.47) (xy 124.46 77.47)
 		)
 		(stroke
@@ -1663,16 +1611,6 @@
 			(type default)
 		)
 		(uuid "5c860298-1909-4151-8ae0-4e3a9192c78a")
-	)
-	(wire
-		(pts
-			(xy 200.66 62.23) (xy 191.77 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6009cf65-77c8-4d2d-b500-f3222d439113")
 	)
 	(wire
 		(pts
@@ -2143,30 +2081,6 @@
 		(uuid "66f30c6d-cfd4-467e-b603-5a0919419eec")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 61.7243 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 191.77 63.5 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "77b1c0b7-9339-48e5-b5bb-d8c2ebcb0bbc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.77 70.3557 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2820,7 +2734,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
+		(lib_id "Connector:Conn_01x01_Socket")
 		(at 205.74 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -2830,9 +2744,9 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(fields_autoplaced yes)
-		(uuid "8d6a1df3-518a-4c9d-a65a-140bf537d786")
-		(property "Reference" "J2"
-			(at 207.01 59.6899 0)
+		(uuid "917e043a-a986-43ae-95ac-577267503098")
+		(property "Reference" "J6"
+			(at 207.01 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2842,8 +2756,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02_Socket"
-			(at 207.01 62.2299 0)
+		(property "Value" "Conn_01x01_Socket"
+			(at 207.01 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2853,7 +2767,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
 			(at 205.74 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2875,7 +2789,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
+		(property "Description" "Generic connector, single row, 01x01, script generated"
 			(at 205.74 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2885,28 +2799,14 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "LCSC Part #" ""
-			(at 205.74 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d43cf3ff-2fc2-46ee-ab5a-f8caca194072")
 		)
 		(pin "1"
-			(uuid "7c457812-eb76-4119-bcdf-d77d3b260034")
+			(uuid "29314a90-24fc-429e-8176-f62caa6deb52")
 		)
 		(instances
 			(project "Power_Delivery"
 				(path "/90f563b9-be46-4886-8cce-5aac98faf30d/918f36bc-c068-4114-ae18-b26851c103e7"
-					(reference "J2")
+					(reference "J6")
 					(unit 1)
 				)
 			)
